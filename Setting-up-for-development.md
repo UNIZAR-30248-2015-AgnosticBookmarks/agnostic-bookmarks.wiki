@@ -5,7 +5,7 @@ Here is explained how to set up the environment for the development
 
 Before start
 ------------
-You will need to have installed [node.js](https://nodejs.org/) (version 4.2.2 recommended) and [MongoDB](https://www.mongodb.org/).
+You will need to have installed [node.js](https://nodejs.org/) ([version 0.12.6](https://nodejs.org/en/blog/release/v0.12.6/) recommended) and [MongoDB](https://www.mongodb.org/).
 
 Syncing the repo
 ----------------
