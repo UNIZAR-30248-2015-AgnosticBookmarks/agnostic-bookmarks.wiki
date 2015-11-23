@@ -13,7 +13,7 @@ Every time you sync your repo you should check dependencies. To automatically in
 
 Set up your properties
 ----------------------
-All the configurations for this application is stored in `app/config.js`. Since this file contains sensitive data (usernames, passwords, keys...) it is not included in this repository. Instead, there is a sample file (`app/config.js.sample`) that shows how this file should be. In order to run this application, you must add manually this file and fill it with your own data.
+All the configurations for this application are stored in `app/config.js`. Since this file contains sensitive data (usernames, passwords, keys...), it is not included in the repository. Instead, there is a sample file (`app/config.js.sample`) that shows how this file should be. In order to run this application, you must add manually this file and fill it with your own data.
 
 Launch the project
 ------------------
@@ -21,6 +21,6 @@ In order to launch the project you must ensure that MongoDB daemon is running. T
 
 Once MongoDB is running, just open a terminal in the root of the project and type `node index.js`
 
-Add new dependencies
+Adding new dependencies
 --------------------
 To add new dependencies to the project, go to the root directory and run `npm install --save <package_name>`. They will be automatically added to package.json. If the modules you want to add are used only for development (compiling, testing, etc) run `npm install --save-dev <package_name>` instead.
