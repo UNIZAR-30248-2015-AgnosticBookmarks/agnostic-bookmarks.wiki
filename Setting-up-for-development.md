@@ -1,6 +1,3 @@
-Setting up for development
-==========================
-
 Here is explained how to set up the environment for the development
 
 Before start
