@@ -106,6 +106,8 @@
 | sortBy | text | It can be sort by: name or date |
 | offset | number | The number of pages to skip |
 | pagsize | number | The number of bookmaks for each page |
+| search | text | Search criteria |
+| tags | text | Tags to include to the search |
 
 ### Search single bookmark by given URL of a user
 | Method | Url Template | Description |
