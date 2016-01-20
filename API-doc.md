@@ -52,7 +52,7 @@
 | Method | URL Template | Description
 |--------|--------|--------|
 | POST | /api/bookmarks | Add a bookmark to a user's collection |
-#### Parameters
+
 | Header | Description |
 |--------|--------|
 | Authentication | Basic HTML Authentication | 
@@ -64,7 +64,7 @@
 | description | text | Bookmark description |
 
 ### Get single bookmark
-| Method | URL Template | Description
+| Method | URL Template | Description |
 |--------|--------|--------|
 | GET | /bookmarks/:bookmarkId | Get single bookmark |
 
@@ -73,7 +73,7 @@
 | Authentication | Basic HTML Authentication | 
 
 ### Update single bookmark
-| Method | URL Template | Description
+| Method | URL Template | Description |
 |--------|--------|--------|
 | PATCH | /bookmarks/:bookmarkId | Update single bookmark |
 
@@ -82,9 +82,17 @@
 | Authentication | Basic HTML Authentication | 
 
 ### Remove single  bookmark
-| Method | URL Template | Description
+| Method | URL Template | Description |
 |--------|--------|--------|
 | DELETE | /bookmarks/:bookmarkId | Remove single bookmark |
+
+| Header | Description |
+|--------|--------|
+| Authentication | Basic HTML Authentication | 
+
+### Search 
+| Method | Url Template | Description |
+|--------|--------|--------| 
 
 | Header | Description |
 |--------|--------|
