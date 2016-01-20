@@ -8,9 +8,12 @@
 | GET | /api/auth | Check the credentials of a user |
 | GET | /api/bookmarks | Get the whole bookmarks collection of a user |
 | POST | /api/bookmarks | Add a bookmark to a user's collection |
-| GET | /bookmarks/:bookmarkId | Get single bookmark |
-| PATCH | /bookmarks/:bookmarkId | Update single bookmark |
-| DELETE | /bookmarks/:bookmarkId | Remove single  bookmark |
+| GET | /api/bookmarks/search | Get all the bookmarks with the requeriments given |
+| GET | /api/bookmarks/bookmark | Search single bookmark by given URL of a user |
+| GET | /api/bookmarks/:bookmarkId | Get single bookmark |
+| PATCH | /api/bookmarks/:bookmarkId | Update single bookmark |
+| DELETE | /api/bookmarks/:bookmarkId | Remove single  bookmark |
+| GET | /api/tags | Get all tags from a single user |
 
 ##Content
 
@@ -18,6 +21,10 @@
 | Method | URL Template | Description
 |--------|--------|--------|
 | POST | /api/users | Add a new user |
+
+| Header | Description |
+|--------|--------|
+| Authentication | Basic HTML Authentication | 
 
 | Field | Type | Description |
 |--------|--------|--------|
