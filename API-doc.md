@@ -47,6 +47,8 @@
 | Field | Type | Description |
 |--------|--------|--------|
 | sortBy | text | It can be sort by: name or date |
+| offset | number | The number of pages to skip |
+| pagsize | number | The number of bookmaks for each page |
 
 ### Add a bookmark to a user's collection
 | Method | URL Template | Description
@@ -90,10 +92,40 @@
 |--------|--------|
 | Authentication | Basic HTML Authentication | 
 
-### Search 
+### Search all the bookmarks with the requeriments given
 | Method | Url Template | Description |
-|--------|--------|--------| 
+|--------|--------|--------|
+| GET | /api/bookmarks/search | Get all the bookmarks with the requeriments given |
 
 | Header | Description |
 |--------|--------|
 | Authentication | Basic HTML Authentication | 
+
+| Field | Type | Description |
+|--------|--------|--------|
+| sortBy | text | It can be sort by: name or date |
+| offset | number | The number of pages to skip |
+| pagsize | number | The number of bookmaks for each page |
+
+### Search single bookmark by given URL of a user
+| Method | Url Template | Description |
+|--------|--------|--------|
+| GET | /api/bookmarks/bookmark | Search single bookmark by given URL of a user |
+
+| Header | Description |
+|--------|--------|
+| Authentication | Basic HTML Authentication | 
+
+| Field | Type | Description |
+|--------|--------|--------|
+| url | text | Url to search |
+
+###  Get all tags from a single user
+| Method | Url Template | Description |
+|--------|--------|--------|
+| GET | /api/tags | Get all tags from a single user |
+
+| Header | Description |
+|--------|--------|
+| Authentication | Basic HTML Authentication | 
+
